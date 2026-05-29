@@ -1,0 +1,14 @@
+# Variables de entorno
+.env
+
+# Entorno virtual de Poetry y Python
+.venv/
+bin/
+lib/
+include/
+pyproyect.toml.bak
+
+# Archivos temporales de python
+__pycache__/
+*.pyc
+.pytest_cache/
